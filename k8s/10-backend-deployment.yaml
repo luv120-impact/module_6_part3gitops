@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/luv120-impact/module_6_part3-backend:0ad0a7a174a6b59abb0c72883d2fd58452ec3947
+          image: ghcr.io/luv120-impact/module_6_part3-backend:be0f2012b2734871a8799290c97d328b18b4a95e
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
